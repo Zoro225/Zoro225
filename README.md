@@ -51,6 +51,8 @@ Provisioned EC2, VPC, IAM using Infrastructure as Code
 Full observability stack on Kubernetes cluster  
 
 
+![snake gif](https://github.com/Zoro225/Zoro225/blob/output/github-snake.svg)
+
 ---
 
 ### 🐳 MEAN Stack Deployment on EC2
